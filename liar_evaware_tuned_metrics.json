@@ -1,0 +1,12 @@
+{
+  "best_meta": {
+    "model": "logreg_C0.25",
+    "features": "both",
+    "valid_cv_acc": 0.24459204766536963,
+    "valid_cv_macro_f1": 0.22578034818496023
+  },
+  "test": {
+    "accuracy": 0.23304754481683554,
+    "macro_f1": 0.20497661663149444
+  }
+}

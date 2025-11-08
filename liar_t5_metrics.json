@@ -1,0 +1,15 @@
+{
+  "valid": {
+    "eval_loss": 0.4401935338973999,
+    "eval_accuracy": 0.27258566978193144,
+    "eval_f1_macro": 0.2495086502925111,
+    "eval_runtime": 160.27,
+    "eval_samples_per_second": 8.011,
+    "eval_steps_per_second": 2.003,
+    "epoch": 3.0
+  },
+  "test": {
+    "accuracy": 0.2821512081060016,
+    "macro_f1": 0.2594417478506446
+  }
+}

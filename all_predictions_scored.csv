@@ -1,0 +1,5 @@
+file,dataset,model,accuracy,macro_f1,n
+snorkel_meta_test_preds.csv,,snorkel_meta_test_preds,0.2509742790335152,0.2497411285976302,1283
+liar_ev_nli_tuned_test_preds.csv,LIAR,liar_ev_nli_tuned_test_preds,0.2088854247856586,0.20826171515880976,1283
+liar_evaware_test_preds.csv,LIAR,liar_evaware_test_preds,0.24395946999220577,0.2285500034344271,1283
+liar_evaware_tuned_test_preds.csv,LIAR,liar_evaware_tuned_test_preds,0.23304754481683554,0.20497661663149444,1283

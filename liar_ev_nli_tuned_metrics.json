@@ -1,0 +1,12 @@
+{
+  "meta_C": 2.0,
+  "test": {
+    "accuracy": 0.2088854247856586,
+    "macro_f1": 0.20826171515880976
+  },
+  "features_used": {
+    "margins": 6,
+    "evidence": 11,
+    "nli": 7
+  }
+}

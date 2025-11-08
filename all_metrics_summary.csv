@@ -1,0 +1,10 @@
+file,dataset,split,model,accuracy,macro_f1
+snorkel_meta_metrics.json,,test,snorkel_meta_metrics,0.2509742790335152,0.2497411285976302
+fn_baseline_metrics.json,FakeNewsNet,test,fn_baseline_metrics,0.8342366757000903,0.7797758290544083
+fn_tuned_metrics.json,FakeNewsNet,test,fn_tuned_metrics,0.8405600722673894,0.7881767511068287
+liar_baseline_metrics.json,LIAR,test,liar_baseline_metrics,0.23616523772408418,0.23796069143661125
+liar_ev_nli_tuned_metrics.json,LIAR,test,liar_ev_nli_tuned_metrics,0.2088854247856586,0.20826171515880976
+liar_evaware_metrics.json,LIAR,test,liar_evaware_metrics,0.24395946999220577,0.2285500034344271
+liar_evaware_tuned_metrics.json,LIAR,test,liar_evaware_tuned_metrics,0.23304754481683554,0.20497661663149444
+liar_t5_metrics.json,LIAR,test,liar_t5_metrics,0.2821512081060016,0.2594417478506446
+liar_tuned_metrics.json,LIAR,test,liar_tuned_metrics,0.2525331254871395,0.2542342498576022

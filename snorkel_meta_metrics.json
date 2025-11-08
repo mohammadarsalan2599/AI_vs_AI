@@ -1,0 +1,14 @@
+{
+  "test": {
+    "accuracy": 0.2509742790335152,
+    "macro_f1": 0.2497411285976302
+  },
+  "classes": [
+    "barely-true",
+    "false",
+    "half-true",
+    "mostly-true",
+    "pants-fire",
+    "true"
+  ]
+}
